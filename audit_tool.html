@@ -1,0 +1,2 @@
+<h2>CSV Audit Tool</h2><textarea id=t rows=10 style=width:100%></textarea><button onclick=run()>Audit</button><pre id=o></pre><script>function run(){let r=t.value.trim().split(/
+/);let s=new Set();let d=0;let m=0;r.forEach((l,i)=>{if(!i)return;let c=l.split(String.fromCharCode(44));if(c.some(x=>!x.trim()))m++;if(s.has(c[0]))d++;s.add(c[0])});o.textContent=String.fromCharCode(82,111,119,115,58)+(r.length-1)+String.fromCharCode(32,68,117,112,115,58)+d+String.fromCharCode(32,77,105,115,115,105,110,103,58)+m}</script>
